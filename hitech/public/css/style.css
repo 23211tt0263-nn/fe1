@@ -1,0 +1,131 @@
+:root {
+    --orange: #e45926; /* Màu cam chuẩn thiết kế */
+    --dark-bg: #222222;
+    --light-gray: #f2f2f2;
+    --btn-gray: #9baab0;
+}
+
+body {
+    background-color: var(--light-gray);
+    font-family: Arial, sans-serif;
+}
+
+/* Header & Nav */
+.main-header { background-color: var(--dark-bg); }
+
+.bg-orange { background-color: var(--orange) !important; }
+
+.custom-nav {
+    padding: 0 15px;
+    height: 60px;
+}
+
+.navbar-nav .nav-link {
+    color: rgba(255,255,255,0.7) !important;
+    padding: 0 20px !important;
+    line-height: 60px;
+    font-weight: 500;
+}
+
+.navbar-nav .nav-link.active {
+    background-color: #d34a1b; /* Màu cam đậm hơn khi active */
+    color: white !important;
+}
+
+.cart-info {
+    color: white;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* Hero Section */
+.hero-section {
+    background-color: var(--dark-bg);
+    padding: 60px 0;
+}
+
+.text-orange { color: var(--orange) !important; }
+
+.hero-desc {
+    color: #999;
+    max-width: 450px;
+}
+
+.btn-shop-now {
+    background-color: #9baab0;
+    color: #222;
+    border: none;
+    border-radius: 20px;
+    padding: 8px 30px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Products */
+.category-bar {
+    background-color: #1a1a1a;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding-left: 15px !important;
+}
+
+.card {
+    border: none;
+    border-radius: 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.product-title {
+    color: var(--orange);
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+}
+
+.product-img-wrapper {
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.price {
+    color: #333;
+    font-weight: bold;
+}
+
+.btn-add-cart {
+    background-color: var(--btn-gray);
+    color: white;
+    border: none;
+    border-radius: 15px;
+    padding: 5px 25px;
+    font-size: 0.85rem;
+    transition: 0.3s;
+}
+
+.btn-add-cart:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+/* Footer & Back to top */
+.footer {
+    font-size: 0.9rem;
+}
+
+.back-to-top {
+    position: absolute;
+    right: 20px;
+    bottom: 10px;
+    background-color: rgba(255,255,255,0.2);
+    color: white;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    border: 1px solid white;
+}
